@@ -23,10 +23,10 @@
 # > 周边首选(有概率出现)
 ^https?:\/\/newclient\.map\.baidu\.com\/feed-server\/nearby\/theme url reject-200
 # client_nearby_req=1, qt=fee, page_id=nearby_page_home
-^https?:\/\/newclient\.map\.baidu\.com\/living\/nearby\/api url script-response-body http://192.168.2.170:8080/baidumap1.js
+^https?:\/\/newclient\.map\.baidu\.com\/living\/nearby\/api url script-response-body https://raw.githubusercontent.com/sea0302/pandamall/refs/heads/master/QuantumultX/baidumap1.js
 
 # 下发配置
-^https?:\/\/mbd\.baidu\.com\/ccs\/v1\/start\/confsync url script-response-body http://192.168.2.170:8080/baidumap1.js
+^https?:\/\/mbd\.baidu\.com\/ccs\/v1\/start\/confsync url script-response-body https://raw.githubusercontent.com/sea0302/pandamall/refs/heads/master/QuantumultX/baidumap1.js
 
 # 地点详情页下面的周边推荐(会留白)
 ^https?:\/\/newclient\.map\.baidu\.com\/living\/growth\/resource\/distribute url reject-200
@@ -47,7 +47,7 @@ if (!$response.body) $done({});
 let body = $response.body;
 
 // 东风日产
-// ^https:\/\/oneapph5\.dongfeng-nissan\.com\.cn\/mb-gw\/dfn-growth\/rest\/plusmember\/member\/memberDesc url script-response-body http://192.168.2.170:8080/baidumap1.js
+// ^https:\/\/oneapph5\.dongfeng-nissan\.com\.cn\/mb-gw\/dfn-growth\/rest\/plusmember\/member\/memberDesc url script-response-body https://raw.githubusercontent.com/sea0302/pandamall/refs/heads/master/QuantumultX/baidumap1.js
 /*if(url.includes('/mb-gw/dfn-growth/rest/plusmember/member/memberDesc')){
     let obj = JSON.parse(body);
     obj.rows.unactivatedPageText.isShowC = 0;
