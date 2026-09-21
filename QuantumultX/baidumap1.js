@@ -95,7 +95,7 @@ if (url.includes('/ccs/v1/start/confsync')) {
         modifyComponent(main, depn,
             'bdmap.mapclient.userCenter',
             'userCore',
-            'https://raw.githubusercontent.com/wf021325/qx/main/bdmap.mapclient.userCenter.zip',
+            'https://raw.githubusercontent.com/sea0302/pandamall/refs/heads/master/QuantumultX/bdmap.mapclient.userCenter.zip',
             '3585a65368c3302990ca290cded175b0'
         );
 
